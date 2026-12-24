@@ -1,6 +1,6 @@
 {
-  "version": "1.0.47",
-  "notes": "Built from v1.0.47. The Edit customer screen now carries the lot too: entry date, entry time, size in man or kilo, and the wood value, filled in from what is saved. Saving writes the lot back, so the balance, the daily list and the month report follow. Money is still recorded only through Collect payment. Installs over your last version and keeps the same ledger.",
-  "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.47/WoodLedger.apk",
-  "size": 10372441
+  "version": "1.0.49",
+  "notes": "Built from v1.0.49. The Sales tab lists wood only: a payment collected against old dues and the write-off that closes an account no longer appear as if they were sales. A sale settled by a later receipt now reads as paid, in green, and only a sale that still owes money is red. The customer account keeps green only where it belongs, on the Paid in full pill and a settled balance. Installs over your last version and keeps the same ledger.",
+  "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.49/WoodLedger.apk",
+  "size": 10373353
 }
