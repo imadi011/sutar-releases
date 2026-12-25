@@ -1,6 +1,6 @@
 {
- "version": "1.0.63",
- "notes": "Built from v1.0.63. The receipt now goes to the customer as a PDF on WhatsApp. The phone box on the receipt sheet still holds the number, and that number is the one the PDF prints - if the customer had none, the number you type is kept on the customer. The green Send PDF on WhatsApp button builds the full receipt page (lot table, totals, footer, in the app's language) and opens WhatsApp on that customer's chat with the PDF already attached, so you only tap send. If WhatsApp cannot take it, Android's share sheet opens instead so the PDF still goes, and nothing is ever sent by the app itself. The quieter Send text on WhatsApp button still sends the written summary, for phones where WhatsApp ignores the chat. Download and Share are unchanged. Installs over your last version and keeps the same ledger.",
- "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.63/WoodLedger.apk",
- "size": 10850123
+ "version": "1.0.64",
+ "notes": "Built from v1.0.64. The receipt sheet is back to how it was in v1.0.61: the phone number box under the receipt, filled from the customer and kept on the customer when you change it, and one green Send on WhatsApp button that opens that customer's chat with the receipt written out ready to send - the shop, the receipt number, the date, what came in, the discount if there was one, and what is still pending. Download and Share work exactly as before. Nothing else in the app changed. Installs over your last version and keeps the same ledger.",
+ "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.64/WoodLedger.apk",
+ "size": 10846439
 }
