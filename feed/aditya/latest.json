@@ -1,6 +1,6 @@
 {
- "version": "1.0.66",
- "notes": "Built from v1.0.66. The WhatsApp message now reads like the printed receipt. After the shop name and the receipt number come the customer, the date and time, and how the money came, then each lot on its own with its date, quantity, rate and amount, then the totals: wood amount, total due, the discount if there was one, what came in and what is still pending - the last two in bold so they stand out - and the Computer generated receipt line at the end. Same shape in Marathi. The receipt sheet itself is unchanged: the phone number box, the green Send on WhatsApp button, Download and Share. Installs over your last version and keeps the same ledger.",
- "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.66/WoodLedger.apk",
- "size": 10847723
+ "version": "1.0.67",
+ "notes": "Built from v1.0.67. Two changes. The WhatsApp receipt text no longer ends with the Computer generated receipt line, so it finishes on what is still pending. And a sale can now be counted in the shop's own unit: beside मन and किलो there is a third choice, इतर, which opens a box for the word the yard uses (नग, फूट, बंडल). That word then shows everywhere the unit shows - the sales list, the lot card, the account, the receipt sheet, the printed receipt and the WhatsApp message - exactly as typed. The sale will not save with इतर chosen and the box empty, and the shop's मन rate is not copied into a unit of its own. Everything else is as it was. Installs over your last version and keeps the same ledger.",
+ "url": "https://github.com/imadi011/sutar-releases/releases/download/v1.0.67/WoodLedger.apk",
+ "size": 10849208
 }
